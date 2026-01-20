@@ -1,0 +1,69 @@
+<!--Komut satırı böyle olşturuluyor-->
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Yaş Kontrolü</title>
+    <style>
+        @font-face {
+    font-family: 'zenithafont'; /* Burda ben kendi fontumu soktum işin içine daha güzel dursun diye */
+    src: url('zenitha.otf') format('opentype');
+        }
+        /* Bu kısım css için(css daha güzel görünmesini sağlıyo bi nevi makyaj gibi bişe) */
+        body {
+            font-family: 'zenithafont'; /*güzel font aradım da bulamadım ya*/
+            text-align: center; /* center yazıyo yani ortalama şeysi */
+            margin-top: 50px;
+        }
+        #yasInput { /*Yaş input aldığımız yerin tipini falan değiştiriyoruz burada*/
+            padding: 10px; 
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        #kontrolButonu { /*Bu da kontrol butonunun tip ile alakalı*/
+            padding: 10px 20px;
+            background-color: #8500f2;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        #sonuc {
+    margin-top: 20px;       /* Üstteki butonla arasına mesafe koyuyorum çok dip dibe duruyor */
+    font-size: 24px;        /* Yazıyı büyüteceğim biraz */
+    font-weight: bold;      /* Yazıyı kalınlaştırır */
+    min-height: 40px;      /* Yazı yokken sayfanın gario görünmesini engelliyor*/
+    transition: color 0.3s; /* renk geçişleri ile ilgili bir şey.. */
+}
+.github-tag {
+    position: fixed;        /* Sayfayı kaydırsan bile yerinde sabit kalır */
+    bottom: 20px;           /* Alttan 20px boşluk */
+    right: 20px;            /* Sağdan 20px boşluk */
+    text-decoration: none;  /* Altındaki çizgiyi kaldırır */
+    color: #8500f2;         /* Butonunla uyumlu mor renk */
+    font-size: 14px;        /* Yazı boyutu */
+    font-weight: bold;      /* Kalın yazı */
+    opacity: 0.7;           /* opaklık ayarı */
+    transition: 0.3s;       /* Hover (üzerine gelme) efekti için geçiş süresi */
+}
+
+.github-tag:hover {
+    opacity: 1;             /* Üzerine gelince tamamen belirginleşir */
+    text-decoration: underline; /* Üzerine gelince altı çizilir */
+}
+    </style>
+</head>
+<body> <!--Burası sitenin kendi içi, iskelet sistemini tasarlıyoruz şuan.-->
+<h1>Yaş Kontrolü</h1> <!--Header, yani başlık-->
+<input type="number" id="yasInput" placeholder="yaşını girsen mi artık?">
+<!-- burada kullanıcıdan input alacağımız bir bölge oluşturup, placeholder ile kutuyu geçici dolduruyoruz -->
+<button id="kontrolButonu">Kontrol Et</button>
+<!-- Buraya bir buton ekleyip tıklanabilir hale getiriyoruz, tabi ki tıkladığımızda js dosyası olmadığı sürece hiçbir şey olmaz.. -->
+<div id="sonuc"></div>
+
+    <script src="yashesapla.js"></script>
+    <a href="https://github.com/EchoKatana" target="_blank" class="github-tag">
+    Yankı M. Kılıç
+</a>
+</body>
+</html>
