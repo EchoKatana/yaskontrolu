@@ -1,3 +1,5 @@
+# README.md dosyası AI yardımı ile oluşturulmuştur. projenin geri kalanında AI kullanılmamıştır.
+
 # Yaş Kontrolü Uygulaması 🎂
 
 Basit ve şık bir yaş doğrulama web uygulaması. Kullanıcının yaşını kontrol ederek giriş izni verir veya reddeder.
@@ -7,6 +9,7 @@ Basit ve şık bir yaş doğrulama web uygulaması. Kullanıcının yaşını ko
 - ✅ Kullanıcı yaşını doğrulama
 - ✅ 18 yaş altı için giriş engelleme
 - ✅ 65 yaş üstü için özel izin uyarısı
+- ✅ 120 yaş üstü için mantık kontrolü
 - ✅ Negatif ve geçersiz yaş girişlerini kontrol etme
 - ✅ Renk kodlu geri bildirim sistemi (yeşil/turuncu/kırmızı)
 - ✅ Özel Zenitha font tasarımı
@@ -27,7 +30,8 @@ Basit ve şık bir yaş doğrulama web uygulaması. Kullanıcının yaşını ko
 | Boş/Geçersiz | Hata mesajı | 🔴 Kırmızı |
 | 0-17 | Giriş yasak | 🔴 Kırmızı |
 | 18-64 | Giriş serbest | 🟢 Yeşil |
-| 65+ | Özel izin gerekli | 🟠 Turuncu |
+| 65-120 | Özel izin gerekli | 🟠 Turuncu |
+| 120+ | Mantık kontrolü | 🔴 Kırmızı |
 
 ## 🛠️ Teknolojiler
 

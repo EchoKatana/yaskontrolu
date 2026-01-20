@@ -17,10 +17,15 @@ let yasMetni = yasInput.value;
         sonuc.textContent = "Giriş yasak :(";
         sonuc.style.color = "red"; //yine giriş yapamadık, hata mesajı
     }
+        else if (yas > 120) { //insan yaşı için mantıklı bir üst sınır koydum
+        sonuc.textContent = "Mezardan mı bağlanıyorsun?";
+        sonuc.style.color = "red"; //hata mesajı
+    }
     else if (yas >= 65) { //pdfte belirtilen 65 yaş üstü durumu
         sonuc.textContent = "Özel izin gerekli";
         sonuc.style.color = "orange"; //uyarı mesajı, kırmızı değil
     }
+
     else { //eğer kontrol edilen her şeyden geçerse en son durum budur
         sonuc.textContent = "Giriş serbest :)";
         sonuc.style.color = "green"; //başarılı mesajı, yeşil yapıyoruz
